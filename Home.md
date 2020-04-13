@@ -1,26 +1,31 @@
-
-
-## 1. 前置条件
+## 一、前置条件
 
 1、注册使用小鹅店铺，取得店铺 app_id
-2、购买小鹅店铺sdk接入服务，取得 client_id
+2、购买小鹅店铺 SDK 接入服务，取得 client_id
+
 
 SDK相关参数名词解释
 
 | 参数名  | 描述  |备注   |
 | ------------ | ------------ | ------------ |
 | app_id  | 店铺id  |  小鹅店铺的店铺id，在管理台获取 |
-| client_id  | 客户端id（对应Client ID）  |  开通sdk服务后在管理台获取 |
+| client_id  | sdk客户端ID（对应Client ID）  |  开通sdk服务后在管理台获取 |
 | secret_key  |  店铺配置安全密钥 |  开通sdk服务后在管理台获取 |
-| resource_type  | 课程类型 1:图文 2:音频 3:视频 4:直播  5:会员 6:专栏   | 根据实际资源类型设置  |
-| resource_id  | 课程资源id  | 在管理台获取  |
+
+SDK相关参数名词解释
+
+| 参数名  | 描述  |备注   |
+| ------------ | ------------ | ------------ |
+| app_id  | 店铺id  |  小鹅店铺的店铺id，在管理台获取 |
+| client_id  | sdk客户端ID（对应Client ID）  |  开通sdk服务后在管理台获取 |
+| secret_key  |  店铺配置安全密钥 |  开通sdk服务后在管理台获取 |
 
 SDK-URL链接配置规则说明
 
 | 参数名  | 规则说明  |备注   |
 | ------------ | ------------ | ------------ |
-| 店铺首页  |  https://{{app_id}}.sdk.xiaoe-tech.com/#/home  |  动态参数 app_id：小鹅店铺id  |
-| 单个课程详情页  | https://{{app_id}}.sdk.xiaoe-tech.com/#/detail/{{resource_type}}/{{resource_id}}  |  动态参数 app_id：小鹅店铺id， resource_type：资源类型， resource_id：该资源的ID |
+| 店铺首页  |  https://{{app_id}}.h5.xiaoeknow.com  |  动态参数 app_id：小鹅店铺id  |
+| 其他页面  |通过小鹅店铺管理台以下路径：“课程管理-图文(课程类型，以图文为例)-点击某个具体的课程分享按钮-点击复制按钮”得到链接：<br>https://wxbe1b550e2f0d61db.h5.xiaoe-tech.com/v1/course/text/i_5e7f809dd6317_qSMuUoAi?type=2  <br>SDK展示链接需要替换链接域名部分为{{app_id}}.h5.xiaoekonow  ,例如，您的appid参数为"apprnDA0ZDw4581"，那么适配SDK展示的链接如下:<br>https://apprnDA0ZDw4581.h5.xiaoeknow.com/v1/course/text/i_5e7f809dd6317_qSMuUoAi?type=2  | 动态参数 "apprnDA0ZDw4581":需动态替换为您的小鹅店铺id |
 
 
 
